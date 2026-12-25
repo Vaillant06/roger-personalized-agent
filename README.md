@@ -55,8 +55,8 @@ From the project root (`/home/sreenath/Sree/Projects/roger-personalized-agent`):
 docker compose up -d --build
 ```
 
-- **Laptop browser:** Open `http://localhost:8000`
-- **Mobile browser (same Wi-Fi):** Find your laptop's LAN IP (`hostname -I`) and open `http://<your-laptop-ip>:8000`
+- **Laptop browser:** Open `http://localhost:8010`
+- **Mobile browser (same Wi-Fi):** Find your laptop's LAN IP (`hostname -I`) and open `http://<your-laptop-ip>:8010`
 
 ### Useful Docker Commands
 
