@@ -1,4 +1,4 @@
-let us create a web application that runs locally on my machine using ollama models we discussed before.
+let us create a web application that runs locally on my machine using ollama models discussed below
 
 Tasks it should perform:
 1. Coding (asking syntax and giving code to asked question)
@@ -59,4 +59,4 @@ techstack:
 4.sqlite db with uploads/ separate and path stored on db
 
 
-first read this draft and come up with a final plan. I will create a repo and share it. then you start building. 
+Read this draft before project implementation
