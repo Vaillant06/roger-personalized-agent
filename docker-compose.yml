@@ -1,0 +1,13 @@
+services:
+  roger:
+    build: .
+    container_name: roger-app
+    restart: unless-stopped
+    network_mode: host
+    environment:
+      ROGER_OLLAMA_URL: http://127.0.0.1:11434
+      ROGER_DATA_DIR: /app/data
+      ROGER_UPLOADS_DIR: /app/uploads
+    volumes:
+      - ./data:/app/data
+      - ./uploads:/app/uploads
